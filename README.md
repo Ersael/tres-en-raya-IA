@@ -51,12 +51,12 @@ El tablero se numera así:
 
 ## Resultados
 
-Posición                          Nodos sin poda  Nodos con poda  Reducción  Tiempo sin (s)  Tiempo con (s)  Mismo valor
-------------------------------------------------------------------------------------------------------------------------
-Tablero vacío (empieza X)                549,946          18,297      96.7%           0.693           0.024           sí
-X en el centro (juega O)                  55,505           2,316      95.8%           0.071           0.003           sí
-X centro, O esquina (juega X)              6,812             703      89.7%           0.009           0.001           sí
-Posición intermedia (juega O)                 39              15      61.5%           0.000           0.000           sí
+| Posición | Nodos sin poda | Nodos con poda | Reducción | Tiempo sin poda (s) | Tiempo con poda (s) | Mismo valor |
+|---|---:|---:|---:|---:|---:|:---:|
+| Tablero vacío (empieza X) | 549,946 | 18,297 | 96.7% | 0.693 | 0.024 | sí |
+| X en el centro (juega O) | 55,505 | 2,316 | 95.8% | 0.071 | 0.003 | sí |
+| X centro, O esquina (juega X) | 6,812 | 703 | 89.7% | 0.009 | 0.001 | sí |
+| Posición intermedia (juega O) | 39 | 15 | 61.5% | 0.000 | 0.000 | sí |
 
 ```
 ```
